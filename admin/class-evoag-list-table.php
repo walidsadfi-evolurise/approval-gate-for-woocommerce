@@ -156,6 +156,8 @@ class EVOAG_List_Table extends WP_List_Table {
 		// phpcs:enable
 		// History ('' status) lists every decided proposal, i.e. everything except pending.
 		$args['not_pending'] = '' === $status;
+		// Set the headers explicitly: the screen's column cache is filled before this table exists.
+		$this->_column_headers = array( $this->get_columns(), array(), $this->get_sortable_columns(), 'summary' );
 		$res                 = EVOAG_Store::query( $args );
 		$this->items         = $res['rows'];
 		$this->set_pagination_args(
