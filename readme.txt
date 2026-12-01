@@ -4,7 +4,7 @@ Tags: woocommerce, rest api, ai agents, approval, automation
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -90,5 +90,14 @@ Use the `evoag_is_gated` filter, e.g. require approval for refunds above an amou
 
 == Changelog ==
 
+= 1.0.1 =
+* Fix: the review queue and the history showed the item count but no rows. The list table now sets its own columns instead of relying on the screen's column cache.
+* Screenshots added.
+
 = 1.0.0 =
 * Initial release.
+
+== Upgrade Notice ==
+
+= 1.0.1 =
+Fixes the review queue and history tables, which displayed no rows.
